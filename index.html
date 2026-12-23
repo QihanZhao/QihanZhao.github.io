@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qihan Zhao 赵启涵</title>
+  <meta name="description" content="Qihan Zhao is an MPhil student at HKUST studying whole-body control and physical interaction for humanoid robots.">
+  <link rel="preload" href="fonts/QZHanSerif-Book.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="fonts/Optima-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="fonts/QZHanSerif-Medium.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="fonts/Optima-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css?v=5">
+  <script src="preview.js?v=5" defer></script>
+</head>
+<body>
+<main id="qihan-research" aria-label="Qihan Zhao">
+  <div class="page">
+    <header class="bio">
+      <h1>Qihan Zhao <span lang="zh-Hans">赵启涵</span></h1>
+      <p>I’m an MPhil student in ECE at <a href="https://ri.hkust.edu.hk/">HKUST’s Robotics Institute</a>, advised by Prof. <a href="https://ri.hkust.edu.hk/node/345">Ping Tan</a>.</p>
+      <p>I left the graduate program at Peking University to pursue research in humanoid robotics. I earned my B.S. in Computer Science from Central South University, where I ranked first among 235 students in my major and received the National Scholarship twice.</p>
+      <p>For the past three years, I’ve studied how humanoid robots learn to interact with people and objects.</p>
+      <p>My long-term mission is to free humanity from physical labor and usher in an era of creativity at scale.</p>
+      <nav aria-label="Contact and profiles">
+        <a href="mailto:qihan.zhao@outlook.com">Email</a>
+        <a href="https://scholar.google.com/citations?user=36UHwBQAAAAJ">Google Scholar</a>
+        <a href="https://github.com/QihanZhao">GitHub</a>
+      </nav>
+    </header>
+    <section class="research" aria-labelledby="pub-heading">
+      <div class="section-heading">
+        <h2 id="pub-heading">Publications</h2>
+        <span>* Equal contribution</span>
+      </div>
+      <article id="humanx">
+        <a class="figure" href="https://wyhuai.github.io/human-x/" aria-label="HumanX project">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="media/humanx.webp">
+            <img src="media/humanx.webp" width="480" height="426" alt="HumanX demonstrations of a humanoid passing, shooting and playing sports.">
+          </picture>
+        </a>
+        <h3><a href="https://wyhuai.github.io/human-x/">HumanX: Toward Agile and Generalizable Humanoid Interaction Skills from Human Videos</a></h3>
+        <p class="authors">Yinhuai Wang*, <strong>Qihan Zhao*</strong>, Yuen Fui Lau*, Runyi Yu, Hok Wai Tsui, Qifeng Chen, Jingbo Wang, Jiangmiao Pang, Ping Tan</p>
+        <div class="references">
+          <span>CoRL 2026</span>
+          <a href="https://wyhuai.github.io/human-x/">Project</a>
+          <a href="https://arxiv.org/abs/2602.02473">Paper</a>
+          <a href="https://github.com/wyhuai/HumanX">Code</a>
+        </div>
+        <p class="summary">HumanX turns human videos into training data for humanoid robots. From one demonstration, a Unitree G1 learned to exchange passes with a person for ten consecutive rounds.</p>
+      </article>
+      <article id="anyshot">
+        <a class="figure" href="https://artixzhang.github.io/anyshot/" aria-label="AnyShot project">
+          <img src="media/anyshot.png" width="1080" height="1080" alt="AnyShot: a humanoid shooting from four positions on an outdoor court, with basketball trajectories overlaid. Vision only, 100% accuracy." loading="lazy">
+        </a>
+        <h3><a href="https://artixzhang.github.io/anyshot/">AnyShot: High-Precision Throwing Across Diverse Motions and Arbitrary Positions</a></h3>
+        <p class="authors">Artix Zhang, Yinhuai Wang, <strong>Qihan Zhao</strong>, Zhixing Zhang, Jiaxin Guo, Jiayang He, Ping Tan</p>
+        <div class="references">
+          <a href="https://artixzhang.github.io/anyshot/">Project</a>
+          <a href="https://artixzhang.github.io/anyshot/#continuous-shots">Demo</a>
+        </div>
+        <p class="summary">A Unitree G1 made 50 consecutive baskets from different positions. We also tested shots after a pump fake or a catch, and demonstrated shooting on an AgiBot A3.</p>
+      </article>
+      <article id="life">
+        <a class="figure" href="https://qihanzhao.github.io/LIFe/#film" aria-label="LIFe film">
+          <img src="media/life.webp" width="2560" height="1440" alt="LIFe film cover showing a humanoid catching a basketball and its operator using a VR headset." loading="lazy">
+        </a>
+        <h3><a href="https://qihanzhao.github.io/LIFe/#film">LIFe: Learning Local Interaction Fields over Humanoid Motion Priors</a></h3>
+        <p class="authors"><strong>Qihan Zhao*</strong>, Jiayang He*, Yinhuai Wang*, Ping Tan</p>
+        <div class="references">
+          <a href="https://qihanzhao.github.io/LIFe/">Project</a>
+          <a href="https://qihanzhao.github.io/LIFe/#film">Demo</a>
+        </div>
+        <p class="summary">Local interaction fields let a humanoid adjust its hands and body to catch, carry, and release objects while a human operator guides its overall motion.</p>
+      </article>
+      <article id="switch">
+        <a class="figure" href="https://arxiv.org/abs/2604.14834" aria-label="Switch paper">
+          <img src="media/switch.webp" width="404" height="396" alt="A humanoid performing a high kick after standing up." loading="lazy">
+          <video muted playsinline loop preload="none" aria-hidden="true" data-clip="media/switch.mp4"></video>
+        </a>
+        <h3><a href="https://arxiv.org/abs/2604.14834">Switch: Learning Agile Skills Switching for Humanoid Robots</a></h3>
+        <p class="authors">Yuen-Fui Lau*, <strong>Qihan Zhao*</strong>, Yinhuai Wang*, Runyi Yu, Hok Wai Tsui, Qifeng Chen, Ping Tan</p>
+        <div class="references">
+          <span>ICRA 2026</span>
+          <a href="https://arxiv.org/abs/2604.14834">Paper</a>
+        </div>
+        <p class="summary">Switch searches a graph of compatible poses in real time so a humanoid can move smoothly from one skill to another, even when a new command arrives mid-motion.</p>
+      </article>
+      <article id="skillmimic">
+        <a class="figure" href="https://ingrid789.github.io/SkillMimic/" aria-label="SkillMimic project">
+          <img src="media/skillmimic.webp" width="600" height="600" alt="A simulated player handling a basketball on a court." loading="lazy">
+          <video muted playsinline loop preload="none" aria-hidden="true" data-clip="media/skillmimic.mp4"></video>
+        </a>
+        <h3><a href="https://ingrid789.github.io/SkillMimic/">SkillMimic: Learning Basketball Interaction Skills from Demonstrations</a></h3>
+        <p class="authors">Yinhuai Wang*, <strong>Qihan Zhao*</strong>, Runyi Yu*, Hok Wai Tsui, Ailing Zeng, Jing Lin, Zhengyi Luo, Jiwen Yu, Xiu Li, Qifeng Chen, Jian Zhang, Lei Zhang, Ping Tan</p>
+        <div class="references">
+          <span>CVPR 2025 <em>Highlight</em></span>
+          <a href="https://ingrid789.github.io/SkillMimic/">Project</a>
+          <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_SkillMimic_Learning_Basketball_Interaction_Skills_from_Demonstrations_CVPR_2025_paper.pdf">Paper</a>
+          <a href="https://github.com/wyhuai/SkillMimic">Code</a>
+        </div>
+        <p class="summary">A simulated player learns to dribble, perform layups, and shoot by imitating the motion of both the player and the ball. A single reward covers all three skills.</p>
+      </article>
+      <article id="skillmimic-v2">
+        <a class="figure" href="https://ingrid789.github.io/SkillMimicV2/" aria-label="SkillMimic-V2 project">
+          <img src="media/v2.webp" width="426" height="240" alt="Simulated characters interacting with objects in a furnished room." loading="lazy">
+          <video muted playsinline loop preload="none" aria-hidden="true" data-clip="media/v2.mp4"></video>
+        </a>
+        <h3><a href="https://ingrid789.github.io/SkillMimicV2/">SkillMimic-V2: Learning Robust and Generalizable Interaction Skills from Sparse and Noisy Demonstrations</a></h3>
+        <p class="authors">Runyi Yu*, Yinhuai Wang*, <strong>Qihan Zhao*</strong>, Hok Wai Tsui, Jingbo Wang, Ping Tan, Qifeng Chen</p>
+        <div class="references">
+          <span>SIGGRAPH 2025</span>
+          <a href="https://ingrid789.github.io/SkillMimicV2/">Project</a>
+          <a href="https://arxiv.org/abs/2505.02094">Paper</a>
+          <a href="https://github.com/Ingrid789/SkillMimic-V2">Code</a>
+        </div>
+        <p class="summary">SkillMimic-V2 generates transitions and recovery motions missing from demonstrations, helping a simulated character switch skills and recover from mistakes.</p>
+      </article>
+      <article id="hot">
+        <a class="figure" href="https://ingrid789.github.io/hot/" aria-label="HOT project">
+          <img src="media/hot.webp" width="600" height="364" alt="A simulated hand tracking a cup as a character lifts it." loading="lazy">
+          <video muted playsinline loop preload="none" aria-hidden="true" data-clip="media/hot.mp4"></video>
+        </a>
+        <h3><a href="https://arxiv.org/html/2512.19583v2">HOT: Learning Generalizable Hand-Object Tracking without Human Demonstration</a></h3>
+        <p class="authors">Runyi Yu*, Xiaoyi Lin*, Hok Wai Tsui*, Yinhuai Wang*, Zhijie Peng, Hui Zhang, <strong>Qihan Zhao</strong>, Ke Fan, Miao Li, Jie Song, Jingbo Wang, Qifeng Chen, Ping Tan</p>
+        <div class="references">
+          <span>NeurIPS 2026</span>
+          <a href="https://ingrid789.github.io/hot/">Project</a>
+          <a href="https://arxiv.org/html/2512.19583v2">Paper</a>
+          <a href="https://github.com/wyhuai/Hand-Object-Tracking">Code</a>
+        </div>
+        <p class="summary">HOT learns to control dexterous hands entirely from synthetic trajectories. It can track new motions across different object shapes and hand designs.</p>
+      </article>
+    </section>
+  </div>
+</main>
+</body>
+</html>

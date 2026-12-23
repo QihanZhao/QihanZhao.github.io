@@ -1,0 +1,36 @@
+Project media
+
+HumanX
+Original 190-frame GIF supplied by Qihan Zhao. The first frame is used
+for readers who prefer reduced motion.
+https://wyhuai.github.io/human-x/
+
+Switch, SkillMimic, SkillMimic-V2 and HOT
+Project team demonstrations from Yinhuai Wang’s research page.
+https://wyhuai.github.io/info/
+https://github.com/wyhuai/info/tree/main/images
+Clips and stills from sw_raw.mp4, skillmimic_manual.mp4,
+2025_SkillMimicV2.gif and sm3.mp4, respectively.
+
+AnyShot
+Original AnyShot basketball cover supplied by Qihan Zhao.
+
+LIFe
+Opening frame of 1108_cover.mp4 supplied by Qihan Zhao.
+https://qihanzhao.github.io/LIFe/#film
+
+The individual project pages and publications linked from each entry
+credit the contributing authors.
+
+Typography
+
+QZ Han Serif Book (470) and Medium (520) are static TrueType subsets
+of Adobe Source Han Serif SC VF (思源宋体, version 2.003). These renamed
+subsets cover the Latin text and the Chinese name 赵启涵.
+https://github.com/adobe-fonts/source-han-serif
+The SIL Open Font License 1.1 is included with the webfont.
+
+Optima Regular and Bold are embedded as Latin TrueType subsets for review.
+Optima is separate from the SIL Open Font License above. The original
+copyright and trademark notices are preserved in each font. Confirm
+webfont rights before publicly hosting these files.
