@@ -28,6 +28,34 @@ document.querySelectorAll('.figure video').forEach(video => {
   reducedMotion.addEventListener('change', stop);
 });
 
+// Keep the first frame visible until both parts of the original GIF are ready.
+// The <picture> source also switches back to the still if reduced motion is enabled.
+const humanX = document.querySelector('#humanx picture img');
+async function loadHumanX() {
+  if (!humanX || reducedMotion.matches) return;
+  reducedMotion.removeEventListener('change', loadHumanX);
+  try {
+    const parts = await Promise.all([1, 2].map(async number => {
+      const response = await fetch('media/humanx.gif.part' + number);
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      return response.blob();
+    }));
+    const gif = new Blob(parts, {type: 'image/gif'});
+    if (gif.size !== 14081010) throw new Error('Incomplete GIF');
+    const still = humanX.src;
+    const animation = URL.createObjectURL(gif);
+    humanX.addEventListener('error', () => {
+      URL.revokeObjectURL(animation);
+      humanX.src = still;
+    }, {once: true});
+    humanX.src = animation;
+  } catch (error) {
+    console.warn('Could not load HumanX animation', error);
+  }
+}
+if (reducedMotion.matches) reducedMotion.addEventListener('change', loadHumanX);
+else loadHumanX();
+
 // Append #font-check to inspect the actual page. No diagnostics run on normal visits.
 (() => {
   const checks = [
